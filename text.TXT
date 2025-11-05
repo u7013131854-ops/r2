@@ -1,1 +1,3 @@
-Ola estou aqui
+ola estou aqui
+
+git status 
